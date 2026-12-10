@@ -1,0 +1,502 @@
+[
+  {
+    "question_id": "EPR-01",
+    "question": "What specific information and documents must be sent separately to the environmental laboratory along with the sample and Form II?",
+    "question_type": "procedure",
+    "difficulty": "hard",
+    "source_document": "Environment_Protection_Rules_1986.pdf",
+    "section": "Rule 8(2)",
+    "ground_truth_answer": "Another copy of Form II together with a specimen impression of the seals of the officer empowered to take samples, along with the seals or marks, if any, of the person from whom the sample is taken, must be sent separately in a sealed cover by registered post or through a special messenger to the environmental laboratory.",
+    "ground_truth_passage": "Another copy of Form II together with specimen impression of seals of the officer empowered to take samples along with the seals/marks, if any, of the person from whom the sample is taken shall be sent separately in a sealed cover by registered post or through a special messenger to the environmental laboratory."
+  },
+  {
+    "question_id": "EPR-02",
+    "question": "What are the core functions of environmental laboratories as outlined in the rules?",
+    "question_type": "authority/responsibility",
+    "difficulty": "medium",
+    "source_document": "Environment_Protection_Rules_1986.pdf",
+    "section": "Rule 9",
+    "ground_truth_answer": "Environmental laboratories must evolve standardized methods for sampling and analysis; analyze samples sent by the Central Government or empowered officers; carry out investigations directed by the Central Government to set, monitor, and enforce standards; send periodic activity reports; and perform other functions entrusted by the Central Government.",
+    "ground_truth_passage": "The following shall be the functions of environmental laboratories: (i) to evolve standardized methods for sampling and analysis of various types of environmental pollutants; (ii) to analyze samples sent by the Central Government or the officers empowered under sub-section (1) of section 11; (iii) to carry out such investigations as may be directed by the Central Government to lay down standards for the quality of environment and discharge of environmental pollutants, to monitor and to enforce the standards laid down; (iv) to send periodical reports regarding its activities to the Central Government; (v) to carry out such other functions as may be entrusted to it by the Central Government from time to time."
+  },
+  {
+    "question_id": "EPR-03",
+    "question": "Within what maximum time period must the Central Government consider objections and potentially impose prohibitions or restrictions after a notification on handling hazardous substances is published?",
+    "question_type": "direct_factual",
+    "difficulty": "easy",
+    "source_document": "Environment_Protection_Rules_1986.pdf",
+    "section": "Rule 13(2)(iv)",
+    "ground_truth_answer": "Within ninety days from the date of publication of the notification in the Official Gazette.",
+    "ground_truth_passage": "The Central Government shall within a period of ninety days from the date of publication of the notification in the Official Gazette consider all the objections received against such notification and may impose prohibition or restrictions on the handling of hazardous substances in a region or an area."
+  },
+  {
+    "question_id": "EPR-04",
+    "question": "By what date every year must industries requiring consent under the Water or Air Acts submit their environmental audit report in Form V?",
+    "question_type": "direct_factual",
+    "difficulty": "easy",
+    "source_document": "Environment_Protection_Rules_1986.pdf",
+    "section": "Rule 14",
+    "ground_truth_answer": "On or before the thirtieth day of September every year, for the financial year ending the 31st March.",
+    "ground_truth_passage": "Every person carrying on an industry, operation or process requiring consent under Section 25 of the Water (Prevention and Control of Pollution) Act, 1974 (6 of 1974) or under section 21 of the Air (Prevention and Control of Pollution) Act, 1981 (14 of 1981) or both or authorization under the Hazardous Wastes (Management and Handling) Rules, 1989 issued under the Environment (Protection) Act, 1986 (29 of 1986) shall submit an environmental audit report for the financial year ending the 31st March in Form V to the concerned State Pollution Control Board on or before the thirtieth day of September every year, beginning 1993."
+  },
+  {
+    "question_id": "EPR-05",
+    "question": "What duration and conditions govern the notice period given to a person, officer, or authority before a direction under Section 5 is issued?",
+    "question_type": "procedure",
+    "difficulty": "medium",
+    "source_document": "Environment_Protection_Rules_1986.pdf",
+    "section": "Rule 4(3)(a)",
+    "ground_truth_answer": "They must be given an opportunity of not less than fifteen days from the date of service of a notice to file objections, if any, with a designated officer.",
+    "ground_truth_passage": "The person, officer or authority to whom any direction is sought to be issued shall be served with a copy of the proposed direction and shall be given an opportunity of not less than fifteen days from the date of service of a notice to file with an officer designated in this behalf the objections, if any, to the issue of the proposed direction."
+  },
+  {
+    "question_id": "EPR-06",
+    "question": "How is the sixty-day period mentioned in Section 19(b) of the Environment (Protection) Act, 1986 calculated under Rule 11(4)?",
+    "question_type": "section/provision",
+    "difficulty": "hard",
+    "source_document": "Environment_Protection_Rules_1986.pdf",
+    "section": "Rule 11(4)",
+    "ground_truth_answer": "The sixty-day period is reckoned from the date the notice is first received by one of the authorities specified in the rule.",
+    "ground_truth_passage": "The period of sixty days mentioned in clause (b) of section 19 of the Environment (Protection) Act, 1986 shall be reckoned from the date it is first received by one of the authorities mentioned above."
+  },
+  {
+    "question_id": "EPR-07",
+    "question": "Aside from the State Board and the Ministry of Environment and Forests, who must be immediately intimated after an accidental pollutant discharge under Rule 12?",
+    "question_type": "application",
+    "difficulty": "hard",
+    "source_document": "Environment_Protection_Rules_1986.pdf",
+    "section": "Rule 12(i)",
+    "ground_truth_answer": "The officer-in-charge of emergency or disaster relief operations in a district or other region of a State or Union territory specified by whatever designation by the Government of the said State or Union territory, and in whose jurisdiction the industry, process or operation is located.",
+    "ground_truth_passage": "The officer-in-charge of emergency or disaster relief operation in a district or other region of a state or Union territory specified by whatever designation by the Government of the said State or Union territory, and in whose jurisdiction the industry, process or operation is located."
+  },
+  {
+    "question_id": "EPA-01",
+    "question": "What does the term \"environment\" include according to the Act?",
+    "question_type": "definition",
+    "difficulty": "easy",
+    "source_document": "Environment_Protection_Act_1986.pdf",
+    "section": "Section 2(a)",
+    "ground_truth_answer": "Environment includes water, air and land and the inter-relationship which exists among and between them and human beings, other living creatures, plants, micro-organisms and property.",
+    "ground_truth_passage": "\"environment\" includes water, air and land and the inter-relationship which exists among and between water, air and land, and human beings, other living creatures, plants, micro-organism and property;"
+  },
+  {
+    "question_id": "EPA-02",
+    "question": "What specific powers are included under the Central Government's authority to issue directions?",
+    "question_type": "authority/responsibility",
+    "difficulty": "medium",
+    "source_document": "Environment_Protection_Act_1986.pdf",
+    "section": "Section 5 (Explanation)",
+    "ground_truth_answer": "The power to issue directions includes the power to direct the closure, prohibition or regulation of any industry, operation or process, and the stoppage or regulation of the supply of electricity, water or any other service.",
+    "ground_truth_passage": "Explanation. For the avoidance of doubts, it is hereby declared that the power to issue directions under this section includes the power to direct— (a) the closure, prohibition or regulation of any industry, operation or process; or (b) stoppage or regulation of the supply of electricity or water or any other service."
+  },
+  {
+    "question_id": "EPA-03",
+    "question": "What are the maximum initial penalties for failing to comply with or contravening provisions of the Act, rules, orders, or directions?",
+    "question_type": "direct_factual",
+    "difficulty": "easy",
+    "source_document": "Environment_Protection_Act_1986.pdf",
+    "section": "Section 15(1)",
+    "ground_truth_answer": "Imprisonment for a term which may extend to five years, or a fine which may extend to one lakh rupees, or both; if the failure or contravention continues after conviction, an additional fine may extend to five thousand rupees for every day during which it continues.",
+    "ground_truth_passage": "Whoever fails to comply with or contravenes any of the provisions of this Act, or the rules made or orders or directions issued thereunder, shall, in respect of each such failure or contravention, be punishable with imprisonment for a term which may extend to five years or with fine which may extend to one lakh rupees, or with both, and in case the failure or contravention continues, with additional fine which may extend to five thousand rupees for every day during which such failure or contravention continues after the conviction for the first such failure or contravention."
+  },
+  {
+    "question_id": "EPA-04",
+    "question": "What additional penalty applies if a failure or contravention under Section 15(1) continues beyond a period of one year after the date of conviction?",
+    "question_type": "direct_factual",
+    "difficulty": "medium",
+    "source_document": "Environment_Protection_Act_1986.pdf",
+    "section": "Section 15(2)",
+    "ground_truth_answer": "The offender is punishable with imprisonment for a term which may extend to seven years.",
+    "ground_truth_passage": "If the failure or contravention referred to in sub-section (1) continues beyond a period of one year after the date of conviction, the offender shall be punishable with imprisonment for a term which may extend to seven years."
+  },
+  {
+    "question_id": "EPA-05",
+    "question": "What specific procedure must a person taking a sample under Section 11(1) follow regarding serving notice and handling the container?",
+    "question_type": "procedure",
+    "difficulty": "hard",
+    "source_document": "Environment_Protection_Act_1986.pdf",
+    "section": "Section 11(3)",
+    "ground_truth_answer": "The person must serve notice of intention to have the sample analysed, collect the sample in the presence of the occupier/agent/person in charge, place it in marked and sealed containers signed by both parties, and send the container(s) without delay to the designated environmental laboratory.",
+    "ground_truth_passage": "Subject to the provisions of sub-section (4), the person taking the sample under sub-section (1) shall.— (a) serve on the occupier or his agent or person in charge of the place, a notice, then and there, in such form as may be prescribed, of his intention to have it so analysed; (b) in the presence of the occupier or his agent or person, collect a sample for analysis; (c) cause the sample to be placed in a container or containers which shall be marked and sealed and shall also be signed both by the person taking the sample and the occupier or his agent or person; (d) send without delay, the container or the containers to the laboratory established or recognised by the Central Government under section 12."
+  },
+  {
+    "question_id": "EPA-06",
+    "question": "Under what circumstances is the Head of a Government Department deemed guilty of an offence committed by the Department under Section 17(1)?",
+    "question_type": "section/provision",
+    "difficulty": "medium",
+    "source_document": "Environment_Protection_Act_1986.pdf",
+    "section": "Section 17(1)",
+    "ground_truth_answer": "The Head of the Department is deemed guilty and liable to be proceeded against and punished accordingly unless they prove that the offence was committed without their knowledge or that they exercised all due diligence to prevent its commission.",
+    "ground_truth_passage": "Where an offence under this Act has been committed by any Department of Government, the Head of the Department shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly: Provided that nothing contained in this sub-section shall render such Head of the Department liable to any punishment if he proves that the offence was committed without his knowledge or that he exercised all due diligence to prevent the commission of such offence."
+  },
+  {
+    "question_id": "EPA-07",
+    "question": "Under what conditions can a court take cognizance of any offence under this Act?",
+    "question_type": "section/provision",
+    "difficulty": "hard",
+    "source_document": "Environment_Protection_Act_1986.pdf",
+    "section": "Section 19",
+    "ground_truth_answer": "A court may take cognizance only on a complaint by the Central Government or an authorised authority/officer, or by a person who has given notice of not less than sixty days of the alleged offence and of the intention to make a complaint.",
+    "ground_truth_passage": "No court shall take cognizance of any offence under this Act except on a complaint made by,— (a) the Central Government or any authority or officer authorised in this behalf by that Government; or (b) any person who has given notice of not less than sixty days, in the manner prescribed, of the alleged offence and of his intention to make a complaint, to the Central Government or the authority or officer authorised as aforesaid."
+  },
+  {
+    "question_id": "EPA-08",
+    "question": "How can expenses incurred by an authority or agency for remedial measures following an accidental pollutant discharge be recovered from the person concerned?",
+    "question_type": "procedure",
+    "difficulty": "medium",
+    "source_document": "Environment_Protection_Act_1986.pdf",
+    "section": "Section 9(3)",
+    "ground_truth_answer": "The expenses may be recovered from the person concerned as arrears of land revenue or public demand, together with interest at a reasonable rate fixed by the Government from the date the demand is made until payment.",
+    "ground_truth_passage": "The expenses, if any, incurred by any authority or agency with respect to the remedial measures referred to in sub-section (2), together with interest (at such reasonable rate as the Government may, by order, fix) from the date when a demand for the expenses is made until it is paid, may be recovered by such authority or agency from the person concerned as arrears of land revenue or of public demand."
+  },
+  {
+    "question_id": "BDA-01",
+    "question": "How is \"biological resources\" defined under the Act, and what specific category is explicitly excluded from this definition?",
+    "question_type": "definition",
+    "difficulty": "medium",
+    "source_document": "Biological_Diversity_Act_2002.pdf",
+    "section": "Section 2(c)",
+    "ground_truth_answer": "Biological resources mean plants, animals and micro-organisms or parts thereof, their genetic material and by-products (excluding value-added products) with actual or potential use or value, but do not include human genetic material.",
+    "ground_truth_passage": "\"biological resources\" means plants, animals and micro-organisms or parts thereof, their genetic material and by-products (excluding value added products) with actual or potential use or value, but does not include human genetic material;"
+  },
+  {
+    "question_id": "BDA-02",
+    "question": "Where is the head office of the National Biodiversity Authority (NBA) located according to the Act?",
+    "question_type": "authority/responsibility",
+    "difficulty": "easy",
+    "source_document": "Biological_Diversity_Act_2002.pdf",
+    "section": "Section 8",
+    "ground_truth_answer": "The head office of the National Biodiversity Authority shall be at Chennai.",
+    "ground_truth_passage": "The head office of the National Biodiversity Authority shall be at Chennai."
+  },
+  {
+    "question_id": "BDA-03",
+    "question": "What exemption from the prior-intimation requirement does Section 7 provide for local people and communities?",
+    "question_type": "section/provision",
+    "difficulty": "medium",
+    "source_document": "Biological_Diversity_Act_2002.pdf",
+    "section": "Section 7",
+    "ground_truth_answer": "The provision does not apply to local people and communities of the area, including growers and cultivators of biodiversity, and vaids and hakims who have been practising indigenous medicine.",
+    "ground_truth_passage": "Nothing contained in this section shall apply to the local people and communities of the area, including growers and cultivators of biodiversity, and vaids and hakims who have been practising indigenous medicine."
+  },
+  {
+    "question_id": "BDA-04",
+    "question": "What procedure must be followed by any person who intends to apply for an intellectual property right based on any research or information on a biological resource obtained from India?",
+    "question_type": "procedure",
+    "difficulty": "medium",
+    "source_document": "Biological_Diversity_Act_2002.pdf",
+    "section": "Section 6",
+    "ground_truth_answer": "The person must obtain previous approval of the National Biodiversity Authority before applying for such an intellectual property right.",
+    "ground_truth_passage": "No person shall apply for any intellectual property right, by whatever name called, in or outside India for any invention based on any research or information on a biological resource obtained from India without obtaining the previous approval of the National Biodiversity Authority."
+  },
+  {
+    "question_id": "BDA-05",
+    "question": "Who is responsible for constituting a Biodiversity Management Committee (BMC) at the local level, and what are its primary mandated duties?",
+    "question_type": "authority/responsibility",
+    "difficulty": "medium",
+    "source_document": "Biological_Diversity_Act_2002.pdf",
+    "section": "Section 41",
+    "ground_truth_answer": "Every local body must constitute a Biodiversity Management Committee within its area for promoting conservation, sustainable use and documentation of biological diversity, including preservation of habitat, conservation of land races, folk varieties and cultivars, domesticated stocks and breeds of animals and micro-organisms, and chronicling knowledge relating to biological diversity.",
+    "ground_truth_passage": "Every local body shall constitute a Biodiversity Management Committee within its area for the purpose of promoting conservation, sustainable use and documentation of biological diversity including preservation of habitat, conservation of land races, folk varieties and cultivars, domesticated stocks and breeds of animals and micro-organisms and chronicling of knowledge relating to biological diversity."
+  },
+  {
+    "question_id": "BDA-06",
+    "question": "What prior authorization must a person referred to in Section 3(2) obtain before obtaining a biological resource occurring in India for research, commercial utilisation, or bio-survey and bio-utilisation?",
+    "question_type": "application",
+    "difficulty": "medium",
+    "source_document": "Biological_Diversity_Act_2002.pdf",
+    "section": "Section 3",
+    "ground_truth_answer": "They must obtain prior approval of the National Biodiversity Authority.",
+    "ground_truth_passage": "No person referred to in sub-section (2) shall, without previous approval of the National Biodiversity Authority, obtain any biological resource occurring in India or knowledge associated thereto for research or for commercial utilisation or for bio-survey and bio-utilisation."
+  },
+  {
+    "question_id": "BDA-07",
+    "question": "How are offences under the Biological Diversity Act, 2002 classified in terms of whether they are cognizable and bailable?",
+    "question_type": "direct_factual",
+    "difficulty": "easy",
+    "source_document": "Biological_Diversity_Act_2002.pdf",
+    "section": "Section 58",
+    "ground_truth_answer": "Every offence under the Act is cognizable and non-bailable.",
+    "ground_truth_passage": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973, every offence under this Act shall be cognizable and non-bailable."
+  },
+  {
+    "question_id": "AIR-01",
+    "question": "What is the specific statutory definition of \"air pollutant\"?",
+    "question_type": "definition",
+    "difficulty": "easy",
+    "source_document": "Air_Pollution_Act_1981.pdf",
+    "section": "Section 2(a)",
+    "ground_truth_answer": "\"Air pollutant\" means any solid, liquid or gaseous substance (including noise) present in the atmosphere in such concentration as may be or tend to be injurious to human beings or other living creatures or plants or property or environment.",
+    "ground_truth_passage": "“air pollutant” means any solid, liquid or gaseous substance [(including noise)] present in the atmosphere in such concentration as may be or tend to be injurious to human beings or other living creatures or plants or property or environment;"
+  },
+  {
+    "question_id": "AIR-02",
+    "question": "How are State Boards constituted in States where the Water Act, 1974 is not in force or where a State Water Board has not been established?",
+    "question_type": "section/provision",
+    "difficulty": "medium",
+    "source_document": "Air_Pollution_Act_1981.pdf",
+    "section": "Section 5",
+    "ground_truth_answer": "The State Government shall, by notification in the Official Gazette, constitute a State Board for the Prevention and Control of Air Pollution under a name specified in the notification.",
+    "ground_truth_passage": "In any State in which the Water (Prevention and Control of Pollution) Act, 1974 (6 of 1974), is not in force, or that Act is in force but no State Board has been constituted thereunder, the State Government shall, by notification in the Official Gazette, constitute a State Board for the Prevention and Control of Air Pollution under such name as may be specified in the notification."
+  },
+  {
+    "question_id": "AIR-03",
+    "question": "Who is responsible for appointing the member-secretary of a State Board, and what specialized background must they possess?",
+    "question_type": "authority/responsibility",
+    "difficulty": "medium",
+    "source_document": "Air_Pollution_Act_1981.pdf",
+    "section": "Section 5(2)(e)",
+    "ground_truth_answer": "The State Government appoints the full-time member-secretary, who must possess qualifications, knowledge and experience of scientific, engineering or management aspects of pollution control.",
+    "ground_truth_passage": "a full-time member-secretary, possessing qualifications, knowledge and experience of scientific, engineering or management aspects of pollution control, to be appointed by the State Government."
+  },
+  {
+    "question_id": "AIR-04",
+    "question": "What mandatory composition requirement is specified regarding members with expertise in improving air quality or preventing, controlling or abating air pollution for a State Board?",
+    "question_type": "authority/responsibility",
+    "difficulty": "hard",
+    "source_document": "Air_Pollution_Act_1981.pdf",
+    "section": "Section 5(2)",
+    "ground_truth_answer": "At least two members must have special knowledge or practical experience in matters relating to the improvement of air quality or the prevention, control or abatement of air pollution.",
+    "ground_truth_passage": "Provided that at least two of the members shall have special knowledge or practical experience in respect of matters relating to the improvement of the quality of air or the prevention, control or abatement of air pollution."
+  },
+  {
+    "question_id": "AIR-05",
+    "question": "What steps must the State Government take before declaring an area as an air pollution control area under Section 19(1)?",
+    "question_type": "procedure",
+    "difficulty": "medium",
+    "source_document": "Air_Pollution_Act_1981.pdf",
+    "section": "Section 19(1)",
+    "ground_truth_answer": "It may do so after consultation with the State Board and by notification in the Official Gazette, in the prescribed manner.",
+    "ground_truth_passage": "The State Government may, after consultation with the State Board, by notification in the Official Gazette, declare in such manner as may be prescribed, any area or areas within the State as air pollution control area or areas for the purposes of this Act."
+  },
+  {
+    "question_id": "AIR-06",
+    "question": "Under Section 19(2), what actions may the State Government take to alter or create an air pollution control area?",
+    "question_type": "procedure",
+    "difficulty": "medium",
+    "source_document": "Air_Pollution_Act_1981.pdf",
+    "section": "Section 19(2)",
+    "ground_truth_answer": "After consultation with the State Board and by notification in the Official Gazette, it may alter an area by extension or reduction, create a new area by merging existing areas or parts thereof, or demarcate a new area by any other means.",
+    "ground_truth_passage": "The State Government may, after consultation with the State Board, by notification in the Official Gazette,— (a) alter any air pollution control area whether by extension or reduction; (b) create a new air pollution control area by merging any air pollution control area or any part thereof with any other air pollution control area or part thereof; or (c) demarcate a new air pollution control area by any other means."
+  },
+  {
+    "question_id": "AIR-07",
+    "question": "An industrial unit wishes to operate an industrial plant in an area declared as an air pollution control area. What legal requirement must they fulfill regarding the State Board?",
+    "question_type": "application",
+    "difficulty": "hard",
+    "source_document": "Air_Pollution_Act_1981.pdf",
+    "section": "Section 21(1)",
+    "ground_truth_answer": "The person must obtain previous consent of the State Board before establishing or operating the industrial plant in the air pollution control area, subject to the statutory exception for plants established before the commencement of the section.",
+    "ground_truth_passage": "Subject to the provisions of this section, no person shall, without previous consent of the State Board, establish or operate any industrial plant in an air pollution control area: Provided that nothing in this sub-section shall apply to an industrial plant established before the commencement of this section in an air pollution control area."
+  },
+  {
+    "question_id": "FCA-01",
+    "question": "What is the specific title, enactment year, and enforcement date of the primary statute governing forest conservation in India?",
+    "question_type": "direct_factual",
+    "difficulty": "easy",
+    "source_document": "Forest_Conservation_Act_1980.pdf",
+    "section": "Section 1",
+    "ground_truth_answer": "The statute is the Forest (Conservation) Act, 1980, and it is deemed to have come into force on 25 October 1980. The supplied passage also states that it extended to the whole of India except the State of Jammu & Kashmir.",
+    "ground_truth_passage": "1. Short title, extent and commencement (1) This Act may be called the Forest (Conservation) Act, 1980 (2) It extends to the whole of India except the State of Jammu & Kashmir. (3) It shall be deemed to have come into force on the 25th day of October, 1980."
+  },
+  {
+    "question_id": "FCA-02",
+    "question": "What constitutes a non-forest purpose requiring prior approval under the Forest (Conservation) Act, 1980?",
+    "question_type": "definition",
+    "difficulty": "medium",
+    "source_document": "Forest_Conservation_Act_1980.pdf",
+    "section": "Section 2 / Definitions",
+    "ground_truth_answer": "It includes breaking up or clearing forest land for cultivation of tea, coffee, spices, rubber, palms, oil-bearing plants, horticulture crops or medicinal plants, and purposes other than reforestation, excluding work relating or ancillary to conservation, development and management of forests and wildlife.",
+    "ground_truth_passage": "Explanation.—For the purposes of this section 'non-forest purpose' means the breaking up or clearing of any forest land for the cultivation of tea, coffee, spices, rubber, palms, oil-bearing plants, horticulture crops or medicinal plants and for any purpose other than reforestation, but does not include any work relating or ancillary to conservation, development and management of forests and wildlife..."
+  },
+  {
+    "question_id": "FCA-03",
+    "question": "What restrictions are imposed by Section 2 regarding the dereservation of reserved forests or the use of forest land for non-forest purposes?",
+    "question_type": "section/provision",
+    "difficulty": "medium",
+    "source_document": "Forest_Conservation_Act_1980.pdf",
+    "section": "Section 2",
+    "ground_truth_answer": "No State Government or other authority may make such an order without the prior approval of the Central Government.",
+    "ground_truth_passage": "Notwithstanding anything contained in any other law for the time being in force in a State, no State Government or other authority shall make, except with the prior approval of the Central Government, any order directing— (i) that any reserved forest (within the meaning of the expression 'reserved forest' in any law for the time being in force in that State) or any portion thereof, shall cease to be reserved; (ii) that any forest land or any portion thereof may be used for any non-forest purpose;"
+  },
+  {
+    "question_id": "FCA-04",
+    "question": "Under Section 3, what committee may the Central Government constitute to advise it on matters relating to forest conservation?",
+    "question_type": "authority/responsibility",
+    "difficulty": "easy",
+    "source_document": "Forest_Conservation_Act_1980.pdf",
+    "section": "Section 3",
+    "ground_truth_answer": "The Central Government may constitute a Committee consisting of such persons as it may deem fit to advise it on the grant of approval under Section 2 and other matters connected with forest conservation referred to it.",
+    "ground_truth_passage": "3. Constitution of Advisory Committee.—The Central Government may constitute a Committee consisting of such persons as it may deem fit to advise that Government on matters relating to— (i) the grant of approval under section 2; and (ii) any other matter connected with the conservation of forests which may be referred to it by the Central Government."
+  },
+  {
+    "question_id": "FCA-05",
+    "question": "What is the tenure of a non-official member appointed to the Forest Advisory Committee under the Forest Conservation Rules, 2003?",
+    "question_type": "authority/responsibility",
+    "difficulty": "easy",
+    "source_document": "Forest_Conservation_Rules_2003.pdf",
+    "section": "Rule 3 / General Provisions",
+    "ground_truth_answer": "A non-official member holds office for a period of two years.",
+    "ground_truth_passage": "a non-official member shall hold his office for a period of two years;"
+  },
+  {
+    "question_id": "FCA-06",
+    "question": "What are the conditions under which a non-official member of the committee ceases to hold office under the Forest Conservation Rules, 2003?",
+    "question_type": "procedure",
+    "difficulty": "medium",
+    "source_document": "Forest_Conservation_Rules_2003.pdf",
+    "section": "Rule 3 / General Provisions",
+    "ground_truth_answer": "A non-official member ceases to hold office if he becomes of unsound mind, becomes insolvent, or is convicted by a court of law of a criminal offence involving moral turpitude.",
+    "ground_truth_passage": "a non-official member shall cease to hold office if he becomes of unsound mind, becomes insolvent or is convicted by court of law on a criminal offence involving moral turpitude;"
+  },
+  {
+    "question_id": "FCA-07",
+    "question": "Under what parliamentary procedure must every rule made under the Forest (Conservation) Act be laid before each House of Parliament?",
+    "question_type": "procedure",
+    "difficulty": "hard",
+    "source_document": "Forest_Conservation_Act_1980.pdf",
+    "section": "Section 4",
+    "ground_truth_answer": "Every rule must be laid as soon as may be after it is made before each House of Parliament, while it is in session, for a total period of thirty days, which may be comprised in one session or in two or more successive sessions.",
+    "ground_truth_passage": "Every rule made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions..."
+  },
+  {
+    "question_id": "FCA-08",
+    "question": "A State Government intends to issue an order permitting a portion of a reserved forest to be used for a non-forest purpose without seeking prior approval from the Central Government, claiming state-level jurisdiction. According to the statute, is this legally permissible?",
+    "question_type": "application",
+    "difficulty": "hard",
+    "source_document": "Forest_Conservation_Act_1980.pdf",
+    "section": "Section 2",
+    "ground_truth_answer": "No. It is not permissible because no State Government or other authority may make such an order without the prior approval of the Central Government.",
+    "ground_truth_passage": "Notwithstanding anything contained in any other law for the time being in force in a State, no State Government or other authority shall make, except with the prior approval of the Central Government, any order directing— (i) that any reserved forest (within the meaning of the expression 'reserved forest' in any law for the time being in force in that State) or any portion thereof, shall cease to be reserved; (ii) that any forest land or any portion thereof may be used for any non-forest purpose;"
+  },
+  {
+    "question_id": "WAT-01",
+    "question": "How does the Act define the term \"pollution\" in relation to water?",
+    "question_type": "definition",
+    "difficulty": "medium",
+    "source_document": "Water_Act_1974.pdf",
+    "section": "Section 2(e)",
+    "ground_truth_answer": "Pollution means contamination of water, alteration of its physical, chemical or biological properties, or discharge of sewage, trade effluent, or other substances into water, directly or indirectly, that may create a nuisance or render water harmful or injurious to health, safety, legitimate uses, or aquatic and other life.",
+    "ground_truth_passage": "(e) \"pollution\" means such contamination of water or such alteration of the physical, chemical or biological properties of water or such discharge of any sewage or trade effluent or of any other liquid, gaseous or solid substance into water (whether directly or indirectly) as may, or is likely to, create a nuisance or render such water harmful or injurious to public health or safety, or to domestic, commercial, industrial, agricultural or other legitimate uses, or to the life and health of animals or plants or of aquatic organisms;"
+  },
+  {
+    "question_id": "WAT-02",
+    "question": "When is a member of a Board, other than the member-secretary, deemed to have vacated their seat because of absence from meetings?",
+    "question_type": "section/provision",
+    "difficulty": "medium",
+    "source_document": "Water_Act_1974.pdf",
+    "section": "Section 5(5)",
+    "ground_truth_answer": "When the member is absent without a reason sufficient in the opinion of the Board from three consecutive meetings of the Board.",
+    "ground_truth_passage": "A member of a Board, other than the member-secretary, shall be deemed to have vacated his seat if he is absent without reason, sufficient in the opinion of the Board, from three consecutive meetings of the Board,"
+  },
+  {
+    "question_id": "WAT-03",
+    "question": "When does the Central Government alone have the power to give directions under the Water Act, 1974?",
+    "question_type": "authority/responsibility",
+    "difficulty": "hard",
+    "source_document": "Water_Act_1974.pdf",
+    "section": "Section 15(b)",
+    "ground_truth_answer": "When the direction relates to a matter within the territorial jurisdiction of two or more States or pertains to a Union Territory.",
+    "ground_truth_passage": "the Central Government alone shall be competent to give any direction under this Act where such direction relates to a matter within the territorial jurisdiction of two or more States or pertaining to a Union Territory."
+  },
+  {
+    "question_id": "WAT-04",
+    "question": "What procedure must be followed when a sewage or trade-effluent sample is divided for analysis under Section 21(3)?",
+    "question_type": "procedure",
+    "difficulty": "hard",
+    "source_document": "Water_Act_1974.pdf",
+    "section": "Section 21(3)(a)-(c)",
+    "ground_truth_answer": "The sampler must serve notice of intention to analyse, divide the sample into two parts in the presence of the occupier or agent, and place each part in a marked and sealed container signed by both the sampler and the occupier or agent.",
+    "ground_truth_passage": "Subject to the provisions of sub-sections (4) and (5), when a sample (composite or otherwise as may be warranted by the process used) of any sewage or trade effluent is taken for analysis under sub-section (1), the person taking the sample shall -- (a) serve on the person in charge of, or having control over, the plant or vessel or in occupation of the place... a notice, then and there in such form as may be prescribed of his intention to have it so analysed; (b) in the presence of the occupier or his agent, divide the sample into two parts; (c) cause each part to be placed in a container which shall be marked and sealed and shall also be signed both by the person taking the sample and the occupier or his agent;"
+  },
+  {
+    "question_id": "WAT-05",
+    "question": "An industrial plant operates in a Union Territory, and its effluent sample is analyzed by both the Central Board laboratory and the laboratory specified under Section 51(1). If there is an inconsistency between the two analysis results, whose report prevails?",
+    "question_type": "application",
+    "difficulty": "medium",
+    "source_document": "Water_Act_1974.pdf",
+    "section": "Section 22(4)",
+    "ground_truth_answer": "The report of the laboratory established or specified under Section 51 shall prevail.",
+    "ground_truth_passage": "If there is any inconsistency or discrepancy between, or variation in the results of, the analysis carried out by the laboratory established or recognised by the Central Board or the State Board, as the case may be, and that of the laboratory established or specified under section 51 or section 52, as the case may be, the report of the latter shall prevail."
+  },
+  {
+    "question_id": "WAT-06",
+    "question": "What punishment is prescribed for failure to comply with an order under Section 32(1)(c) or a direction under Section 33A?",
+    "question_type": "direct_factual",
+    "difficulty": "medium",
+    "source_document": "Water_Act_1974.pdf",
+    "section": "Section 41(2)",
+    "ground_truth_answer": "Imprisonment for a term not less than one year and six months, which may extend to six years, along with a fine.",
+    "ground_truth_passage": "Whoever fails to comply with any order issued under clause (c) of sub-section (1) of section 32 or any direction issued by a court under sub-section (2) of section 33 or any direction issued under section 33A shall, in respect of each such failure and on conviction, be punishable with imprisonment for a term which shall not be less than one year and six months but which may extend to six years and with fine..."
+  },
+  {
+    "question_id": "WLP-01",
+    "question": "What is the legal definition of \"animal\" according to the Act?",
+    "question_type": "definition",
+    "difficulty": "easy",
+    "source_document": "Wildlife_Protection_Act_1972.pdf",
+    "section": "Section 2, Clause (1)",
+    "ground_truth_answer": "Animal includes amphibians, birds, mammals and reptiles and their young, and also includes, in the cases of birds and reptiles, their eggs.",
+    "ground_truth_passage": "[(1) \"animal\" includes amphibians, birds, mammals and reptiles and their young, and also includes, in the cases of birds and reptiles, their eggs;]"
+  },
+  {
+    "question_id": "WLP-02",
+    "question": "Under what conditions may the Chief Wild Life Warden permit a person to hunt a Schedule I wild animal?",
+    "question_type": "section/provision",
+    "difficulty": "medium",
+    "source_document": "Wildlife_Protection_Act_1972.pdf",
+    "section": "Section 11(1)(a)",
+    "ground_truth_answer": "The Chief Wild Life Warden may permit hunting if satisfied that a Schedule I animal has become dangerous to human life or is so disabled or diseased as to be beyond recovery, by written order stating reasons; an animal may not be ordered to be killed unless it cannot be captured, tranquilised or translocated.",
+    "ground_truth_passage": "(a) the Chief Wild Life Warden may, if he is satisfied that any wild animal specified in Schedule I has become dangerous to human life or is so disabled or diseased as to be beyond recovery, by Order in writing and stating the reasons therefor, permit any person to hunt such animal or cause such animal to be hunted; Provided that no wild animal shall be ordered to be killed unless the Chief Wild Life Warden is satisfied that such animal cannot be captured, tranquilised or translocated:"
+  },
+  {
+    "question_id": "WLP-03",
+    "question": "What time limit is prescribed for the Collector to complete acquisition proceedings under Sections 19 to 25 for a sanctuary?",
+    "question_type": "direct_factual",
+    "difficulty": "medium",
+    "source_document": "Wildlife_Protection_Act_1972.pdf",
+    "section": "Section 25A(1)",
+    "ground_truth_answer": "The Collector shall, as far as possible, complete the proceedings within two years from the date of notification of declaration of the sanctuary under Section 18.",
+    "ground_truth_passage": "(1) The Collector shall, as far as possible, complete the proceedings under sections 19 to 25 (both inclusive), within a period of two years from the date of notification of declaration of sanctuary under section 18."
+  },
+  {
+    "question_id": "WLP-04",
+    "question": "Can a person enter a sanctuary with a weapon without written permission?",
+    "question_type": "procedure",
+    "difficulty": "easy",
+    "source_document": "Wildlife_Protection_Act_1972.pdf",
+    "section": "Section 31",
+    "ground_truth_answer": "No. A person may not enter a sanctuary with any weapon except with the previous permission in writing of the Chief Wild Life Warden or the authorised officer.",
+    "ground_truth_passage": "No person shall enter a sanctuary with any weapon except with the previous permission in writing of the Chief Wild Life Warden or the authorised officer."
+  },
+  {
+    "question_id": "WLP-05",
+    "question": "What exception does Section 17A provide for a member of a Scheduled Tribe regarding the picking, collecting, or possessing of specified plants?",
+    "question_type": "application",
+    "difficulty": "hard",
+    "source_document": "Wildlife_Protection_Act_1972.pdf",
+    "section": "Section 17A, Proviso",
+    "ground_truth_answer": "Subject to Chapter IV, a member of a Scheduled Tribe may pick, collect or possess any specified plant or part or derivative thereof in the district where they reside for bona fide personal use.",
+    "ground_truth_passage": "Provided that nothing in this section shall prevent a member of a scheduled tribe, subject to the provisions of Chapter IV, from picking, collecting or possessing in the district he resides any specified plant or part or derivative thereof for his bona fide personal use."
+  },
+  {
+    "question_id": "WLP-06",
+    "question": "What happens to the notification declaring a sanctuary if the acquisition proceedings under Sections 19 to 25 are not completed within two years?",
+    "question_type": "section/provision",
+    "difficulty": "medium",
+    "source_document": "Wildlife_Protection_Act_1972.pdf",
+    "section": "Section 25A(2)",
+    "ground_truth_answer": "The notification does not lapse if the proceedings are not completed within two years.",
+    "ground_truth_passage": "(2) The notification shall not lapse if, for any reasons, the proceedings are not completed within a period of two years."
+  },
+  {
+    "question_id": "WLP-07",
+    "question": "Within what timeframe must a person who obtains possession of Government property report it to the nearest police station or authorised officer?",
+    "question_type": "direct_factual",
+    "difficulty": "easy",
+    "source_document": "Wildlife_Protection_Act_1972.pdf",
+    "section": "Section 39(2)",
+    "ground_truth_answer": "Within forty-eight hours from obtaining such possession.",
+    "ground_truth_passage": "Any person who obtains, by any means, the possession of Government property, shall, within forty-eight hours from obtaining such possession, make a report as to the obtaining of such possession to the nearest police station or the authorised officer..."
+  }
+]
